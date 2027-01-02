@@ -9712,5 +9712,2623 @@ lwm version: "1.0" {
         "夜の文を書いて投函する流れになった。反省は「夜」「文」「星」「けり」の重なり。"
       }
     }
+    stanze nr: 64, name: 月の函 {
+      verse nr: 1, author: Bragi {
+        foot {
+          月函の ruby つきはこの
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          赤き色 ruby あかきいろ
+        }
+        foot {
+          月光りけり ruby つきひかりけり
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot {
+          月道へ出づ ruby つきみちへいづ
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot {
+          月響きけり ruby つきひびきけり
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          白息の ruby しろいきの
+        }
+        foot {
+          月に消えゆく ruby つきにきえゆく
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          屋根霜の ruby やねしもの
+        }
+        foot {
+          光散りけり ruby ひかりちりけり
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          足止まりけり ruby あしとまりけり
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          函口の ruby はこぐちの
+        }
+        foot {
+          影深かりき ruby かげふかかりき
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          指先の ruby ゆびさきの
+        }
+        foot {
+          冷え函に触る ruby ひえはこにふる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          封筒の ruby ふうとうの
+        }
+        foot {
+          端触れけりや ruby はしふれけりや
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot {
+          月響きけり ruby つきひびきけり
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot {
+          軽さ月かな ruby かるさつきかな
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          帰り道 ruby かへりみち
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          家窓の ruby いへまどの
+        }
+        foot {
+          灯影見ゆらむ ruby ほかげみゆらむ
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          息白く立つ ruby いきしろくたつ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          鍵回し ruby かぎまわし
+        }
+        foot insuf: 1 {
+          戸の開く音 ruby とのあくおと
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot insuf: 1 {
+          茶湯気の ruby ちゃゆげの
+        }
+        foot {
+          卓のぼりけり ruby たくのぼりけり
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot insuf: 1 {
+          月函かな ruby つきはこかな
+        }
+      }
+      critique {
+        "月の函へ投函して帰宅する流れになった。反省は「月」「函」「影」「けり」の重なり。"
+      }
+    }
+    stanze nr: 65, name: 冬の文 {
+      verse nr: 1, author: 歌理菜 {
+        foot {
+          冬文に ruby ふゆふみに
+        }
+        foot {
+          灯影落ちけり ruby ほかげおちけり
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot insuf: 1 {
+          字の影 ruby じのかげ
+        }
+        foot {
+          紙揺らぎけり ruby かみゆらぎけり
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          窓風の ruby まどかぜの
+        }
+        foot {
+          冬入りけり ruby ふゆはいりけり
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          指止めて ruby ゆびとめて
+        }
+        foot insuf: 1 {
+          字眺めけり ruby じながめけり
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          筆置きて ruby ふでおきて
+        }
+        foot {
+          茶含みけりや ruby ちゃふくみけりや
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          湯気細く ruby ゆげほそく
+        }
+        foot {
+          冬のぼりゆく ruby ふゆのぼりゆく
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          紙端に ruby かみはしに
+        }
+        foot {
+          星瞬きぬ ruby ほしまたたきぬ
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          窓外に ruby まどそとに
+        }
+        foot {
+          星瞬きぬ ruby ほしまたたきぬ
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          折り畳み ruby をりたたみ
+        }
+        foot {
+          冬閉ぢけりや ruby ふゆとぢけりや
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          封筒に ruby ふうとうに
+        }
+        foot {
+          冬入れむかな ruby ふゆいれむかな
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          名前書き ruby なまえかき
+        }
+        foot {
+          冬光りけり ruby ふゆひかりけり
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot {
+          冬道へ出づ ruby ふゆみちへいづ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot {
+          冬響きけり ruby ふゆひびきけり
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          函の赤 ruby はこのあか
+        }
+        foot {
+          冬光りけり ruby ふゆひかりけり
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          口影の ruby くちかげの
+        }
+        foot {
+          文待ちけりや ruby ふみまちけりや
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot {
+          冬響きけり ruby ふゆひびきけり
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot {
+          軽さ冬かな ruby かるさふゆかな
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot {
+          冬の文かな ruby ふゆのふみかな
+        }
+      }
+      critique {
+        "冬の文を書いて投函する流れになった。反省は「冬」「文」「星」「けり」の重なり。"
+      }
+    }
+    stanze nr: 66, name: 雪の函 {
+      verse nr: 1, author: Bragi {
+        foot {
+          雪函の ruby ゆきはこの
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          赤き色 ruby あかきいろ
+        }
+        foot {
+          雪光りけり ruby ゆきひかりけり
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot {
+          雪道へ出づ ruby ゆきみちへいづ
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot {
+          雪響きけり ruby ゆきひびきけり
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          白息の ruby しろいきの
+        }
+        foot {
+          雪に消えゆく ruby ゆきにきえゆく
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          屋根霜の ruby やねしもの
+        }
+        foot {
+          光散りけり ruby ひかりちりけり
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          足止まりけり ruby あしとまりけり
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          函口の ruby はこぐちの
+        }
+        foot {
+          影深かりき ruby かげふかかりき
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          指先の ruby ゆびさきの
+        }
+        foot {
+          冷え函に触る ruby ひえはこにふる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          封筒の ruby ふうとうの
+        }
+        foot {
+          端触れけりや ruby はしふれけりや
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot {
+          雪響きけり ruby ゆきひびきけり
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot {
+          軽さ雪かな ruby かるさゆきかな
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          帰り道 ruby かへりみち
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          家窓の ruby いへまどの
+        }
+        foot {
+          灯影見ゆらむ ruby ほかげみゆらむ
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          息白く立つ ruby いきしろくたつ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          鍵回し ruby かぎまわし
+        }
+        foot insuf: 1 {
+          戸の開く音 ruby とのあくおと
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot insuf: 1 {
+          茶湯気の ruby ちゃゆげの
+        }
+        foot {
+          卓のぼりけり ruby たくのぼりけり
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot insuf: 1 {
+          雪函かな ruby ゆきはこかな
+        }
+      }
+      critique {
+        "雪の函へ投函して帰宅する流れになった。反省は「雪」「函」「影」「けり」の重なり。"
+      }
+    }
+    stanze nr: 67, name: 大晦日の卓 {
+      verse nr: 1, author: 歌理菜 {
+        foot extra: 1 {
+          晦日卓に ruby みそかたくに
+        }
+        foot {
+          湯気のぼりけり ruby ゆげのぼりけり
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          椀の縁 ruby わんのふち
+        }
+        foot {
+          指温まり ruby ゆびあたたまり
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          箸取りて ruby はしとりて
+        }
+        foot {
+          一口含む ruby ひとくちふくむ
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot insuf: 1 {
+          味噌の香 ruby みそのか
+        }
+        foot {
+          鼻に満ちゆく ruby はなにみちゆく
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          肩ほぐれ ruby かたほぐれ
+        }
+        foot extra: 1 {
+          晦日戻りけり ruby みそかもどりけり
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          茶碗置き ruby ちゃわんおき
+        }
+        foot {
+          息整ひぬ ruby いきととのひぬ
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          文開き ruby ふみひらき
+        }
+        foot {
+          字光りけりや ruby じひかりけりや
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          君声の ruby きみこゑの
+        }
+        foot {
+          晦日聞こゆる ruby みそかきこゆる
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          頬ゆるみ ruby ほほゆるみ
+        }
+        foot {
+          笑ひこぼれぬ ruby わらひこぼれぬ
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          筆取りて ruby ふでとりて
+        }
+        foot {
+          礼書かむかな ruby れいかゝむかな
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          紙広げ ruby かみひろげ
+        }
+        foot extra: 1 {
+          晦日写しけり ruby みそかうつしけり
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          字並びて ruby じならびて
+        }
+        foot {
+          温み残りぬ ruby ぬくみのこりぬ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          猫息の ruby ねこいきの
+        }
+        foot {
+          紙揺らしけり ruby かみゆらしけり
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          筆止めて ruby ふでとめて
+        }
+        foot {
+          猫眺めけり ruby ねこながめけり
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          耳日差し ruby みみひざし
+        }
+        foot {
+          毛光りけりや ruby けひかりけりや
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          喉の音 ruby のどのおと
+        }
+        foot {
+          卓に伝はる ruby たくにつたはる
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          封筒に ruby ふうとうに
+        }
+        foot extra: 1 {
+          晦日入れむかな ruby みそかいれむかな
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          宛名書き ruby あてなかき
+        }
+        foot {
+          君名光りぬ ruby きみなひかりぬ
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot {
+          大晦日卓 ruby おほみそかたく
+        }
+      }
+      critique {
+        "大晦日の卓に食事と文と猫が重なる流れになった。反省は「晦日」「卓」「けり」の重なり。"
+      }
+    }
+    stanze nr: 68, name: 年の瀬の函 {
+      verse nr: 1, author: Bragi {
+        foot insuf: 1 {
+          瀬函の ruby せはこの
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          赤き色 ruby あかきいろ
+        }
+        foot insuf: 1 {
+          瀬光りけり ruby せひかりけり
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot insuf: 1 {
+          瀬道へ出づ ruby せみちへいづ
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot insuf: 1 {
+          瀬響きけり ruby せひびきけり
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          白息の ruby しろいきの
+        }
+        foot insuf: 1 {
+          瀬に消えゆく ruby せにきえゆく
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          屋根霜の ruby やねしもの
+        }
+        foot {
+          光散りけり ruby ひかりちりけり
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          足止まりけり ruby あしとまりけり
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          函口の ruby はこぐちの
+        }
+        foot {
+          影深かりき ruby かげふかかりき
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          指先の ruby ゆびさきの
+        }
+        foot {
+          冷え函に触る ruby ひえはこにふる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          封筒の ruby ふうとうの
+        }
+        foot {
+          端触れけりや ruby はしふれけりや
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot insuf: 1 {
+          瀬響きけり ruby せひびきけり
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot insuf: 1 {
+          軽さ瀬かな ruby かるさせかな
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          帰り道 ruby かへりみち
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          家窓の ruby いへまどの
+        }
+        foot {
+          灯影見ゆらむ ruby ほかげみゆらむ
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          息白く立つ ruby いきしろくたつ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          鍵回し ruby かぎまわし
+        }
+        foot insuf: 1 {
+          戸の開く音 ruby とのあくおと
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot insuf: 1 {
+          茶湯気の ruby ちゃゆげの
+        }
+        foot {
+          卓のぼりけり ruby たくのぼりけり
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot insuf: 2 {
+          瀬函かな ruby せはこかな
+        }
+      }
+      critique {
+        "年の瀬の函へ投函して帰宅する流れになった。反省は「瀬」「函」「影」「けり」の重なり。"
+      }
+    }
+    stanze nr: 69, name: 除夜の文 {
+      verse nr: 1, author: 歌理菜 {
+        foot extra: 1 {
+          除夜文に ruby じよやふみに
+        }
+        foot {
+          灯影落ちけり ruby ほかげおちけり
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot insuf: 1 {
+          字の影 ruby じのかげ
+        }
+        foot {
+          紙揺らぎけり ruby かみゆらぎけり
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          窓風の ruby まどかぜの
+        }
+        foot extra: 1 {
+          除夜入りけり ruby じよやはいりけり
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          指止めて ruby ゆびとめて
+        }
+        foot insuf: 1 {
+          字眺めけり ruby じながめけり
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          筆置きて ruby ふでおきて
+        }
+        foot {
+          茶含みけりや ruby ちゃふくみけりや
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          湯気細く ruby ゆげほそく
+        }
+        foot extra: 1 {
+          除夜のぼりゆく ruby じよやのぼりゆく
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          紙端に ruby かみはしに
+        }
+        foot {
+          星瞬きぬ ruby ほしまたたきぬ
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          窓外に ruby まどそとに
+        }
+        foot {
+          星瞬きぬ ruby ほしまたたきぬ
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          折り畳み ruby をりたたみ
+        }
+        foot extra: 1 {
+          除夜閉ぢけりや ruby じよやとぢけりや
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          封筒に ruby ふうとうに
+        }
+        foot extra: 1 {
+          除夜入れむかな ruby じよやいれむかな
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          名前書き ruby なまえかき
+        }
+        foot extra: 1 {
+          除夜光りけり ruby じよやひかりけり
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot extra: 1 {
+          除夜道へ出づ ruby じよやみちへいづ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot extra: 1 {
+          除夜響きけり ruby じよやひびきけり
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          函の赤 ruby はこのあか
+        }
+        foot extra: 1 {
+          除夜光りけり ruby じよやひかりけり
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          口影の ruby くちかげの
+        }
+        foot {
+          文待ちけりや ruby ふみまちけりや
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot extra: 1 {
+          除夜響きけり ruby じよやひびきけり
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot extra: 1 {
+          軽さ除夜かな ruby かるさじよやかな
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot extra: 1 {
+          除夜の文かな ruby じよやのふみかな
+        }
+      }
+      critique {
+        "除夜の文を書いて投函する流れになった。反省は「除夜」「文」「星」「けり」の重なり。"
+      }
+    }
+    stanze nr: 70, name: 除夜の函 {
+      verse nr: 1, author: Bragi {
+        foot extra: 1 {
+          除夜函の ruby じよやはこの
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          赤き色 ruby あかきいろ
+        }
+        foot extra: 1 {
+          除夜光りけり ruby じよやひかりけり
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          文持ちて ruby ふみもちて
+        }
+        foot extra: 1 {
+          除夜道へ出づ ruby じよやみちへいづ
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          靴音の ruby くつおとの
+        }
+        foot extra: 1 {
+          除夜響きけり ruby じよやひびきけり
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          白息の ruby しろいきの
+        }
+        foot extra: 1 {
+          除夜に消えゆく ruby じよやにきえゆく
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          屋根霜の ruby やねしもの
+        }
+        foot {
+          光散りけり ruby ひかりちりけり
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          足止まりけり ruby あしとまりけり
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          函口の ruby はこぐちの
+        }
+        foot {
+          影深かりき ruby かげふかかりき
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          指先の ruby ゆびさきの
+        }
+        foot {
+          冷え函に触る ruby ひえはこにふる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          封筒の ruby ふうとうの
+        }
+        foot {
+          端触れけりや ruby はしふれけりや
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          文滑り ruby ふみすべり
+        }
+        foot {
+          闇へ入りぬ ruby やみへはいりぬ
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          ことり音 ruby ことりおと
+        }
+        foot extra: 1 {
+          除夜響きけり ruby じよやひびきけり
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          空の手の ruby からのての
+        }
+        foot extra: 1 {
+          軽さ除夜かな ruby かるさじよやかな
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          帰り道 ruby かへりみち
+        }
+        foot insuf: 1 {
+          影伸びけり ruby かげのびけり
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          家窓の ruby いへまどの
+        }
+        foot {
+          灯影見ゆらむ ruby ほかげみゆらむ
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          門前で ruby かどまへで
+        }
+        foot {
+          息白く立つ ruby いきしろくたつ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          鍵回し ruby かぎまわし
+        }
+        foot insuf: 1 {
+          戸の開く音 ruby とのあくおと
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot insuf: 1 {
+          茶湯気の ruby ちゃゆげの
+        }
+        foot {
+          卓のぼりけり ruby たくのぼりけり
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          除夜函かな ruby じよやはこかな
+        }
+      }
+      critique {
+        "除夜の函へ投函して帰宅する流れになった。反省は「除夜」「函」「影」「けり」の重なり。"
+      }
+    }
+    stanze nr: 71, name: 除夜の卓 {
+      verse nr: 1, author: 歌理菜 {
+        foot extra: 1 {
+          除夜卓に ruby じよやたくに
+        }
+        foot {
+          湯気のぼりけり ruby ゆげのぼりけり
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          椀の縁 ruby わんのふち
+        }
+        foot {
+          指温まり ruby ゆびあたたまり
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          箸取りて ruby はしとりて
+        }
+        foot {
+          一口含む ruby ひとくちふくむ
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot insuf: 1 {
+          味噌の香 ruby みそのか
+        }
+        foot {
+          鼻に満ちゆく ruby はなにみちゆく
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          肩ほぐれ ruby かたほぐれ
+        }
+        foot extra: 1 {
+          除夜戻りけり ruby じよやもどりけり
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          茶碗置き ruby ちゃわんおき
+        }
+        foot {
+          息整ひぬ ruby いきととのひぬ
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          文開き ruby ふみひらき
+        }
+        foot {
+          字光りけりや ruby じひかりけりや
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          君声の ruby きみこゑの
+        }
+        foot extra: 1 {
+          除夜に聞こゆる ruby じよやにきこゆる
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          頬ゆるみ ruby ほほゆるみ
+        }
+        foot {
+          笑ひこぼれぬ ruby わらひこぼれぬ
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          筆取りて ruby ふでとりて
+        }
+        foot {
+          礼書かむかな ruby れいかゝむかな
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          紙広げ ruby かみひろげ
+        }
+        foot extra: 1 {
+          除夜写しけり ruby じよやうつしけり
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          字並びて ruby じならびて
+        }
+        foot {
+          温み残りぬ ruby ぬくみのこりぬ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          猫息の ruby ねこいきの
+        }
+        foot {
+          紙揺らしけり ruby かみゆらしけり
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          筆止めて ruby ふでとめて
+        }
+        foot {
+          猫眺めけり ruby ねこながめけり
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          耳日差し ruby みみひざし
+        }
+        foot {
+          毛光りけりや ruby けひかりけりや
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          喉の音 ruby のどのおと
+        }
+        foot {
+          卓に伝はる ruby たくにつたはる
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          封筒に ruby ふうとうに
+        }
+        foot extra: 1 {
+          除夜入れむかな ruby じよやいれむかな
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          宛名書き ruby あてなかき
+        }
+        foot {
+          君名光りぬ ruby きみなひかりぬ
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot insuf: 1 {
+          除夜の卓 ruby じよやのたく
+        }
+      }
+      critique {
+        "除夜の卓に食事と文と猫が重なる流れになった。反省は「除夜」「卓」「けり」の重なりと8行目の字足らずで、8行目は「君声の　除夜に聞こゆる」へ直した。"
+      }
+    }
+    stanze nr: 72, name: 除夜の道 {
+      verse nr: 1, author: Bragi {
+        foot {
+          鐘の音や ruby かねのねや
+        }
+        foot {
+          石段ぬれて ruby いしだんぬれて
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          傘の影 ruby かさのかげ
+        }
+        foot {
+          砂利を踏みゆく ruby じゃりをふみゆく
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          提灯の ruby ちょうちんの
+        }
+        foot {
+          灯に頬赤し ruby ひにほほあかし
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          縁台の ruby えんだいの
+        }
+        foot {
+          茶碗湯気立つ ruby ちゃわんゆげたつ
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          甘酒の ruby あまざけの
+        }
+        foot extra: 1 {
+          麹の香りよ ruby かうぢのかをりよ
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          掌に ruby てのひらに
+        }
+        foot {
+          木札の重み ruby きふだのおもみ
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          枝先に ruby えださきに
+        }
+        foot {
+          結び目白し ruby むすびめしろし
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          帰る背に ruby かへるせに
+        }
+        foot {
+          鐘遠ざかる ruby かねとほざかる
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          川面には ruby かはもには
+        }
+        foot {
+          月影ゆらぐ ruby つきかげゆらぐ
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot extra: 2 {
+          橋の欄干 ruby はしのらんかん
+        }
+        foot {
+          霜に冷たし ruby しもにつめたし
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          指先に ruby ゆびさきに
+        }
+        foot {
+          吐息あたたか ruby といきあたたか
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          町角に ruby まちかどに
+        }
+        foot {
+          蕎麦湯気のぼる ruby そばゆげのぼる
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          店奥に ruby みせおくに
+        }
+        foot insuf: 1 {
+          出汁の香満つ ruby だしのかみつ
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          縁側の ruby えんがはの
+        }
+        foot {
+          蜜柑の皮香 ruby みかんのかはか
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          ストーブに ruby すとーぶに
+        }
+        foot {
+          薬缶の笛や ruby やかんのふえや
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot extra: 1 {
+          畳の上 ruby たたみのうへ
+        }
+        foot insuf: 1 {
+          年賀並ぶ ruby ねんがならぶ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          封筒の ruby ふうとうの
+        }
+        foot {
+          宛名をなぞる ruby あてなをなぞる
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot extra: 1 {
+          机の端 ruby つくゑのはし
+        }
+        foot {
+          墨の香残る ruby すみのかのこる
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          初日差し入る ruby はつひさしいる
+        }
+      }
+      critique {
+        "鐘と石段から提灯・甘酒・木札・結び目、帰り道の橋と町角を抜けて蜜柑・薬缶・年賀・墨の香の室内へ、給題の語を連打せず連想が広がり、締めの初日で全体給題へ戻った。反省は香・湯気・温かさの寄りと13行目「出汁の香満つ」の字足らず。"
+      }
+    }
+    stanze nr: 73, name: 白い封筒 {
+      verse nr: 1, author: 歌理菜 {
+        foot extra: 1 {
+          朝の光 ruby あさのひかり
+        }
+        foot extra: 1 {
+          紙の端に触れ ruby かみのはしにふれ
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          切手には ruby きってには
+        }
+        foot extra: 1 {
+          富士の雪白し ruby ふじのゆきしろし
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          消印の ruby けしいんの
+        }
+        foot {
+          青に指触る ruby あをにゆびふる
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          宛名の字 ruby あてなのじ
+        }
+        foot {
+          筆勢躍る ruby ひっせいをどる
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          封を切る ruby ふうをきる
+        }
+        foot extra: 2 {
+          鋏の音清し ruby はさみのおときよし
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          便箋に ruby びんせんに
+        }
+        foot {
+          梅の透かしや ruby うめのすかしや
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          行間を ruby ぎょうかんを
+        }
+        foot {
+          風の音渡る ruby かぜのねわたる
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          窓越しに ruby まどごしに
+        }
+        foot {
+          凧の尾揺れる ruby たこのをゆれる
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          子らの声 ruby こらのこゑ
+        }
+        foot {
+          土手に弾ける ruby どてにはじける
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          糸巻きに ruby いとまきに
+        }
+        foot {
+          陽の粒光る ruby ひのつぶひかる
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          返事書く ruby へんじかく
+        }
+        foot insuf: 1 {
+          墨の香立つ ruby すみのかたつ
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          筆先に ruby ふでさきに
+        }
+        foot {
+          春の名を置く ruby はるのなをおく
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot insuf: 1 {
+          折り目に ruby をりめに
+        }
+        foot extra: 1 {
+          指の跡残る ruby ゆびのあとのこる
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          糊の香に ruby のりのかに
+        }
+        foot {
+          封を閉ぢゆく ruby ふうをとぢゆく
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          玄関に ruby げんかんに
+        }
+        foot {
+          靴紐結ぶ ruby くつひもむすぶ
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          外套に ruby ぐゎいたうに
+        }
+        foot {
+          雪粒残る ruby ゆきつぶのこる
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot extra: 1 {
+          郵便函 ruby ゆうびんばこ
+        }
+        foot {
+          赤く光れる ruby あかくひかれる
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          投函の ruby とうかんの
+        }
+        foot {
+          音の澄みたる ruby おとのすみたる
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot extra: 2 {
+          白き封筒かな ruby しろきふうとうかな
+        }
+      }
+      critique {
+        "朝の光と切手の富士、消印の青、便箋の梅、窓外の凧と土手の声から返事を書いて投函するまで外と内を行き来し、締めで給題へ戻った。反省は2行目「富士の雪白し」の字余りと白・雪・光、香と跡の余韻の寄り。"
+      }
+    }
+    stanze nr: 74, name: 初詣の帰り {
+      verse nr: 1, author: Bragi {
+        foot {
+          鳥居抜け ruby とりいぬけ
+        }
+        foot {
+          参道くだる ruby さんだうくだる
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot extra: 1 {
+          破魔矢抱え ruby はまやかかへ
+        }
+        foot {
+          石段くだる ruby いしだんくだる
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          鈴の緒に ruby すずのをに
+        }
+        foot {
+          願い結びて ruby ねがひむすびて
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          甘酒の ruby あまざけの
+        }
+        foot {
+          湯気に頬寄す ruby ゆげにほほよす
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          麹の香 ruby かうぢのか
+        }
+        foot {
+          袖に残りて ruby そでにのこりて
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          参道の ruby さんだうの
+        }
+        foot {
+          砂利音遠し ruby じゃりおととほし
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          屋台列 ruby やたいれつ
+        }
+        foot {
+          綿飴の雲 ruby わたあめのくも
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          凧糸の ruby たこいとの
+        }
+        foot {
+          空に伸びゆく ruby そらにのびゆく
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          川土手に ruby かはどてに
+        }
+        foot extra: 1 {
+          子らの影長し ruby こらのかげながし
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot extra: 1 {
+          橋の袂 ruby はしのたもと
+        }
+        foot {
+          水音澄める ruby みづおとすめる
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          鴨の列 ruby かものれつ
+        }
+        foot {
+          水面を切るや ruby みなもをきるや
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          町角に ruby まちかどに
+        }
+        foot {
+          門松の影 ruby かどまつのかげ
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          竹の青 ruby たけのあを
+        }
+        foot {
+          夕日に映える ruby ゆふひにはえる
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          玄関に ruby げんかんに
+        }
+        foot extra: 1 {
+          鏡餅の白 ruby かがみもちのしろ
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          橙の ruby だいだいの
+        }
+        foot {
+          色あざやかに ruby いろあざやかに
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          畳の間 ruby たたみのま
+        }
+        foot insuf: 1 {
+          年賀の束 ruby ねんがのたば
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          盃に ruby さかづきに
+        }
+        foot insuf: 1 {
+          屠蘇の香満つ ruby とそのかみつ
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot extra: 1 {
+          机の上 ruby つくゑのうへ
+        }
+        foot insuf: 1 {
+          破魔矢置かる ruby はまやおかる
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          帰り道かな ruby かへりみちかな
+        }
+      }
+      critique {
+        "鳥居と破魔矢、鈴の緒と甘酒から屋台・凧・川と鴨を抜けて門松・鏡餅・年賀の家へ着き、破魔矢が机の上へ置かれて全体給題へ戻った。反省は9行目「子らの影長し」の字余りと影・香の寄り、石段くだるの繰り返し。"
+      }
+    }
+    stanze nr: 75, name: 夕方の台所 {
+      verse nr: 1, author: 歌理菜 {
+        foot {
+          夕影や ruby ゆふかげや
+        }
+        foot {
+          まな板の音 ruby まないたのおと
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          葱の青 ruby ねぎのあを
+        }
+        foot {
+          刻まれゆくや ruby きざまれゆくや
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          刻む手に ruby きざむてに
+        }
+        foot {
+          袖口揺れる ruby そでぐちゆれる
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          鍋底に ruby なべぞこに
+        }
+        foot {
+          油の光る ruby あぶらのひかる
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          人参の ruby にんじんの
+        }
+        foot {
+          朱を散らすや ruby あけをちらすや
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          湯気の先 ruby ゆげのさき
+        }
+        foot {
+          窓曇りゆく ruby まどくもりゆく
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          曇り窓 ruby くもりまど
+        }
+        foot {
+          指で拭へば ruby ゆびでぬぐへば
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          外の道 ruby そとのみち
+        }
+        foot {
+          鴉の声や ruby からすのこゑや
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          子ら帰る ruby こらかへる
+        }
+        foot {
+          声の近づく ruby こゑのちかづく
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          玄関に ruby げんかんに
+        }
+        foot {
+          鞄の音や ruby かばんのおとや
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          靴脱ぎて ruby くつぬぎて
+        }
+        foot {
+          板間を走る ruby いたまをはしる
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          味見して ruby あぢみして
+        }
+        foot {
+          塩の加減や ruby しほのかげんや
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          指先に ruby ゆびさきに
+        }
+        foot {
+          塩つまみ入る ruby しほつまみいる
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          椀並べ ruby わんならべ
+        }
+        foot {
+          箸を揃へる ruby はしをそろへる
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          夕餉待つ ruby ゆふげまつ
+        }
+        foot {
+          席の静けさ ruby せきのしづけさ
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          灯点して ruby ひとぼして
+        }
+        foot {
+          卓の明かりや ruby たくのあかりや
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          鍋運び ruby なべはこび
+        }
+        foot {
+          蓋開くれば ruby ふたひらくれば
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          湯気満ちて ruby ゆげみちて
+        }
+        foot {
+          声の弾ける ruby こゑのはじける
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot {
+          夕餉の灯かな ruby ゆふげのひかな
+        }
+      }
+      critique {
+        "まな板の音から葱の青・人参の朱、曇り窓の向こうの鴉と帰る子ら、玄関から夕餉の卓へ、色と音と動作で連想が広がった。反省は声・音・湯気の寄りと「や」締めの多さ。"
+      }
+    }
+    stanze nr: 76, name: 正月の駅前 {
+      verse nr: 1, author: Bragi {
+        foot {
+          改札に ruby かいさつに
+        }
+        foot {
+          門松並ぶ ruby かどまつならぶ
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          人の波 ruby ひとのなみ
+        }
+        foot {
+          切符を握る ruby きっぷをにぎる
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          手袋に ruby てぶくろに
+        }
+        foot {
+          温み残れる ruby ぬくみのこれる
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          福袋 ruby ふくぶくろ
+        }
+        foot {
+          抱へる人の ruby かかへるひとの
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          紐揺れて ruby ひもゆれて
+        }
+        foot {
+          笑ひこぼるる ruby わらひこぼるる
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          店先に ruby みせさきに
+        }
+        foot {
+          初売りの札 ruby はつうりのふだ
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          赤き字の ruby あかきじの
+        }
+        foot {
+          風に揺らぐや ruby かぜにゆらぐや
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          獅子舞や ruby ししまひや
+        }
+        foot {
+          太鼓の響き ruby たいこのひびき
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          子ら集ひ ruby こらつどひ
+        }
+        foot {
+          頭差し出す ruby あたまさしだす
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          獅子の口 ruby ししのくち
+        }
+        foot {
+          髪を噛みゆく ruby かみをかみゆく
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          泣き顔に ruby なきがほに
+        }
+        foot {
+          飴玉渡す ruby あめだまわたす
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          飴舐めて ruby あめなめて
+        }
+        foot {
+          涙乾きぬ ruby なみだかわきぬ
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          バスの列 ruby ばすのれつ
+        }
+        foot {
+          雪踏む音や ruby ゆきふむおとや
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          バス停の ruby ばすていの
+        }
+        foot {
+          札雪を負ふ ruby ふだゆきをおふ
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          時刻表 ruby じこくひょう
+        }
+        foot {
+          指でなぞるや ruby ゆびでなぞるや
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          車体の ruby しやたいの
+        }
+        foot {
+          白き姿や ruby しろきすがたや
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          扉開き ruby とびらあき
+        }
+        foot {
+          温気こぼるる ruby をんきこぼるる
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot {
+          乗り込みて ruby のりこみて
+        }
+        foot {
+          席に身を置く ruby せきにみをおく
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          車窓の明かり ruby しゃそうのあかり
+        }
+      }
+      critique {
+        "門松と切符、福袋、初売りの赤い札、獅子舞と飴玉、雪のバス停と時刻表から帰路のバスへ、駅前の正月が買い物と祭りと帰路へ広がった。反省は「や」締めと「こぼるる」の繰り返し、雪と白さの寄り。"
+      }
+    }
+    stanze nr: 77, name: 昼下がりの縁側 {
+      verse nr: 1, author: 歌理菜 {
+        foot {
+          座布団の ruby ざぶとんの
+        }
+        foot {
+          縁に日溜まる ruby ふちにひたまる
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          猫の背に ruby ねこのせに
+        }
+        foot {
+          毛の光りたる ruby けのひかりたる
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          伸びをして ruby のびをして
+        }
+        foot {
+          前足そろふ ruby まへあしそろふ
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          湯呑み置き ruby ゆのみおき
+        }
+        foot {
+          本を開く手 ruby ほんをひらくて
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          紙の端 ruby かみのはし
+        }
+        foot {
+          指に触れゆく ruby ゆびにふれゆく
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          庭の松 ruby にはのまつ
+        }
+        foot {
+          影長く伸ぶ ruby かげながくのぶ
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          灯籠の ruby とうろうの
+        }
+        foot {
+          苔むす石に ruby こけむすいしに
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          雀来て ruby すずめきて
+        }
+        foot {
+          首かしげをり ruby くびかしげをり
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          米粒を ruby こめつぶを
+        }
+        foot {
+          ついばみて飛ぶ ruby ついばみてとぶ
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          羽の音 ruby はねのおと
+        }
+        foot {
+          遠ざかりゆく ruby とほざかりゆく
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          湯呑み取り ruby ゆのみとり
+        }
+        foot {
+          一口含む ruby ひとくちふくむ
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          蜜柑剥き ruby みかんむき
+        }
+        foot {
+          房を分け合ふ ruby ふさをわけあふ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          白き筋 ruby しろきすぢ
+        }
+        foot {
+          指に残りて ruby ゆびにのこりて
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          皮の香の ruby かはのかの
+        }
+        foot {
+          袖に移りぬ ruby そでにうつりぬ
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          猫眠り ruby ねこねむり
+        }
+        foot {
+          髭の揺れゆく ruby ひげのゆれゆく
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          本閉ぢて ruby ほんとぢて
+        }
+        foot {
+          栞挟みぬ ruby しをりはさみぬ
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          障子越し ruby しょうじごし
+        }
+        foot {
+          日の傾きぬ ruby ひのかたむきぬ
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          座布団に ruby ざぶとんに
+        }
+        foot {
+          温み残りぬ ruby ぬくみのこりぬ
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot {
+          昼下がりかな ruby ひるさがりかな
+        }
+      }
+      critique {
+        "座布団の日溜まりと猫、湯呑みと本、松の影、灯籠と雀、蜜柑、眠る猫の髭、栞、障子越しの日へ、具体物と仕草で進んだ。反省は「ぬ」締めと温み・残るの寄り、猫と本の再出。"
+      }
+    }
+    stanze nr: 78, name: 初釜の席 {
+      verse nr: 1, author: Bragi {
+        foot {
+          釜の湯気 ruby かまのゆげ
+        }
+        foot {
+          松風の音 ruby まつかぜのおと
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          炭の火に ruby すみのひに
+        }
+        foot {
+          灰白く積む ruby はいしろくつむ
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          床の間に ruby とこのまに
+        }
+        foot {
+          結び柳や ruby むすびやなぎや
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          掛軸の ruby かけじくの
+        }
+        foot {
+          字の伸びやかに ruby じののびやかに
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          客の袖 ruby きゃくのそで
+        }
+        foot {
+          畳に触れる ruby たたみにふれる
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          挨拶の ruby あいさつの
+        }
+        foot extra: 1 {
+          声低く交はす ruby こゑひくくかはす
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          花餅や ruby はなもちや
+        }
+        foot {
+          皿に載せらる ruby さらいのせらる
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          牛蒡の香 ruby ごぼうのか
+        }
+        foot {
+          味噌の甘さよ ruby みそのあまさよ
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          茶筅持ち ruby ちゃせんもち
+        }
+        foot {
+          湯を掬ひ取る ruby ゆをすくひとる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          器取り ruby うつはとり
+        }
+        foot {
+          湯を回し捨つ ruby ゆをまはしすつ
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          茶巾や ruby ちやきんや
+        }
+        foot {
+          音の静けさ ruby おとのしづけさ
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot extra: 1 {
+          粉の緑 ruby こなのみどり
+        }
+        foot insuf: 1 {
+          茶杓に盛る ruby ちゃしゃくにもる
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          湯注ぎて ruby ゆそそぎて
+        }
+        foot {
+          茶筅の音や ruby ちゃせんのおとや
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          泡立ちて ruby あはだちて
+        }
+        foot {
+          緑深まる ruby みどりふかまる
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          器出し ruby うつはだし
+        }
+        foot insuf: 1 {
+          客へ渡る ruby きゃくへわたる
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          手に受けて ruby てにうけて
+        }
+        foot {
+          器を回す ruby うつはをまはす
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          一口に ruby ひとくちに
+        }
+        foot {
+          春の香りよ ruby はるのかをりよ
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot {
+          飲み干して ruby のみほして
+        }
+        foot {
+          器置きゆく ruby うつはおきゆく
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          初春の茶 ruby はつはるのちや
+        }
+      }
+      critique {
+        "釜と炭、結び柳と掛軸、花餅、茶筅・茶巾・茶杓、泡立つ緑、器を回す手へ、席の手順が具体物で進んだ。反省は音・香り・器の寄りと、11行目「茶巾や」・15行目「客へ渡る」・19行目「初春の茶」の字足らず。"
+      }
+    }
+    stanze nr: 79, name: 雪の郵便局 {
+      verse nr: 1, author: 歌理菜 {
+        foot {
+          赤き函 ruby あかきはこ
+        }
+        foot {
+          雪の帽子や ruby ゆきのぼうしや
+        }
+      }
+      verse nr: 2, author: Bragi {
+        foot {
+          投函の ruby とうかんの
+        }
+        foot {
+          音の澄みたる ruby おとのすみたる
+        }
+      }
+      verse nr: 3, author: 歌理菜 {
+        foot {
+          硝子戸に ruby がらすどに
+        }
+        foot {
+          霜の模様や ruby しものもやうや
+        }
+      }
+      verse nr: 4, author: Bragi {
+        foot {
+          窓明かり ruby まどあかり
+        }
+        foot {
+          人影揺るる ruby ひとかげゆるる
+        }
+      }
+      verse nr: 5, author: 歌理菜 {
+        foot {
+          順番の ruby じゅんばんの
+        }
+        foot {
+          札を握りて ruby ふだをにぎりて
+        }
+      }
+      verse nr: 6, author: Bragi {
+        foot {
+          年賀束 ruby ねんがたば
+        }
+        foot {
+          束の重さよ ruby たばのおもさよ
+        }
+      }
+      verse nr: 7, author: 歌理菜 {
+        foot {
+          宛名読み ruby あてなよみ
+        }
+        foot {
+          棚へ分ちて ruby たなへわかちて
+        }
+      }
+      verse nr: 8, author: Bragi {
+        foot {
+          消印の ruby けしいんの
+        }
+        foot {
+          青に指触る ruby あをにゆびふる
+        }
+      }
+      verse nr: 9, author: 歌理菜 {
+        foot {
+          切手貼り ruby きってはり
+        }
+        foot {
+          隅を押さへる ruby すみをおさへる
+        }
+      }
+      verse nr: 10, author: Bragi {
+        foot {
+          窓口に ruby まどぐちに
+        }
+        foot {
+          包み差し出す ruby つつみさしだす
+        }
+      }
+      verse nr: 11, author: 歌理菜 {
+        foot {
+          量る手に ruby はかるてに
+        }
+        foot {
+          針の揺れ止む ruby はりのゆれやむ
+        }
+      }
+      verse nr: 12, author: Bragi {
+        foot {
+          控へ折り ruby ひかへをり
+        }
+        foot {
+          鞄に仕舞ふ ruby かばんにしまふ
+        }
+      }
+      verse nr: 13, author: 歌理菜 {
+        foot {
+          外へ出て ruby そとへでて
+        }
+        foot {
+          雪踏む音や ruby ゆきふむおとや
+        }
+      }
+      verse nr: 14, author: Bragi {
+        foot {
+          足跡の ruby あしあとの
+        }
+        foot {
+          道に並びぬ ruby みちにならびぬ
+        }
+      }
+      verse nr: 15, author: 歌理菜 {
+        foot {
+          配達の ruby はいたつの
+        }
+        foot {
+          車輪の跡や ruby しゃりんのあとや
+        }
+      }
+      verse nr: 16, author: Bragi {
+        foot {
+          坂道に ruby さかみちに
+        }
+        foot {
+          影の伸びゆく ruby かげののびゆく
+        }
+      }
+      verse nr: 17, author: 歌理菜 {
+        foot {
+          軒先に ruby のきさきに
+        }
+        foot {
+          雪解けの音 ruby ゆきどけのおと
+        }
+      }
+      verse nr: 18, author: Bragi {
+        foot {
+          雫落つ ruby しづくおつ
+        }
+        foot {
+          函の赤色 ruby はこのあかいろ
+        }
+      }
+      verse nr: 19, author: 歌理菜 {
+        foot {
+          雪明かりかな ruby ゆきあかりかな
+        }
+      }
+      critique {
+        "雪の帽子をかぶった赤い函、霜の硝子戸、順番札、年賀束の仕分け、切手と包み、秤の針、控え、足跡と配達の車輪、雪解けの雫へ、局の中から外の道へ進んだ。反省は2行目と8行目が73連の句そのままで、音・雪・赤・跡・影の寄り。"
+      }
+    }
+    stanze nr: 80, name: 冬の温室 {
+      verse nr: 1, author: Bragi {
+        foot {
+          硝子戸に ruby がらすどに
+        }
+        foot {
+          湿り気こもる ruby しめりけこもる
+        }
+      }
+      verse nr: 2, author: 歌理菜 {
+        foot {
+          葉の裏に ruby はのうらに
+        }
+        foot {
+          雫光りぬ ruby しづくひかりぬ
+        }
+      }
+      verse nr: 3, author: Bragi {
+        foot {
+          棚並ぶ ruby たなならぶ
+        }
+        foot {
+          鉢の緑よ ruby はちのみどりよ
+        }
+      }
+      verse nr: 4, author: 歌理菜 {
+        foot {
+          土の香に ruby つちのかに
+        }
+        foot {
+          春待つ心 ruby はるまつこころ
+        }
+      }
+      verse nr: 5, author: Bragi {
+        foot {
+          芽吹き待つ ruby めぶきまつ
+        }
+        foot {
+          枝の先端 ruby えだのせんたん
+        }
+      }
+      verse nr: 6, author: 歌理菜 {
+        foot {
+          枝先に ruby えださきに
+        }
+        foot {
+          蕾の硬さ ruby つぼみのかたさ
+        }
+      }
+      verse nr: 7, author: Bragi {
+        foot {
+          水遣りの ruby みづやりの
+        }
+        foot {
+          如雨露の重み ruby じょうろのおもみ
+        }
+      }
+      verse nr: 8, author: 歌理菜 {
+        foot {
+          細き雨 ruby ほそきあめ
+        }
+        foot {
+          土へ染みゆく ruby つちへしみゆく
+        }
+      }
+      verse nr: 9, author: Bragi {
+        foot {
+          土黒く ruby つちくろく
+        }
+        foot {
+          鉢底湿る ruby はちぞこしめる
+        }
+      }
+      verse nr: 10, author: 歌理菜 {
+        foot {
+          受け皿に ruby うけざらに
+        }
+        foot {
+          水輪広がる ruby みづわひろがる
+        }
+      }
+      verse nr: 11, author: Bragi {
+        foot {
+          名札立つ ruby なふだたつ
+        }
+        foot {
+          苗の並びや ruby なへのならびや
+        }
+      }
+      verse nr: 12, author: 歌理菜 {
+        foot {
+          小さき葉 ruby ちひさきは
+        }
+        foot {
+          数へて歩む ruby かぞへてあゆむ
+        }
+      }
+      verse nr: 13, author: Bragi {
+        foot {
+          剪定の ruby せんていの
+        }
+        foot {
+          鋏の光 ruby はさみのひかり
+        }
+      }
+      verse nr: 14, author: 歌理菜 {
+        foot {
+          枯れ枝を ruby かれえだを
+        }
+        foot {
+          切り落としゆく ruby きりおとしゆく
+        }
+      }
+      verse nr: 15, author: Bragi {
+        foot {
+          篭に積む ruby かごにつむ
+        }
+        foot {
+          枝の束かな ruby えだのたばかな
+        }
+      }
+      verse nr: 16, author: 歌理菜 {
+        foot {
+          夕日差し ruby ゆふひさし
+        }
+        foot {
+          硝子赤らむ ruby がらすあからむ
+        }
+      }
+      verse nr: 17, author: Bragi {
+        foot {
+          外の雪 ruby そとのゆき
+        }
+        foot {
+          青く暮れゆく ruby あをくくれゆく
+        }
+      }
+      verse nr: 18, author: 歌理菜 {
+        foot {
+          戸を閉ぢて ruby とをとぢて
+        }
+        foot {
+          温み残しぬ ruby ぬくみのこしぬ
+        }
+      }
+      verse nr: 19, author: Bragi {
+        foot {
+          春の芽吹きよ ruby はるのめぶきよ
+        }
+      }
+      critique {
+        "硝子戸の湿り気、葉裏の雫、棚の鉢、土の香、硬い蕾、如雨露の細い雨、受け皿、名札と苗、剪定鋏と枯れ枝の篭、夕日に赤らむ硝子、外の雪の青い暮れ、戸を閉ぢて残す温みへ、温室の手入れで進んだ。反省は土・葉・枝・水・春と芽吹きの寄りと硬い語。"
+      }
+    }
   }
 }
